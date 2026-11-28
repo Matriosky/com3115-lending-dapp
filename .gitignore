@@ -1,0 +1,18 @@
+node_modules/
+.DS_Store
+
+# Hardhat build output
+hardhat/artifacts/
+hardhat/cache/
+hardhat/types/
+
+# Local-node deployments are throwaway. Sepolia deployments (chain-11155111) are committed.
+hardhat/ignition/deployments/chain-31337/
+
+# Frontend build output
+frontend/dist/
+
+# Local settings
+.env
+.env.*
+!.env.local.example
