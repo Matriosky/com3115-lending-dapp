@@ -104,3 +104,6 @@ One person deploys; everyone else only needs the addresses.
 | Transaction stays pending on the local chain | Stale MetaMask history after a node restart | Clear activity tab data |
 | `npx hardhat test` cannot download the compiler | No internet on first run | Connect once; the compiler is cached afterwards |
 | Changes to `.env.local` have no effect | Vite reads env files at start | Stop and rerun `npm run dev` |
+
+## Second wallet results 
+Works just as fine as first wallet
