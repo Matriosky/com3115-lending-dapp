@@ -1,6 +1,6 @@
 // Sepolia deployment. Paste the new addresses here after every redeploy.
-const SEPOLIA_TOKEN_ADDRESS = "";
-const SEPOLIA_LENDING_ADDRESS = "";
+const SEPOLIA_TOKEN_ADDRESS = "0xb5e6F5b5f1E50Cc2111A6AeE2257F3Fe4563f41b";
+const SEPOLIA_LENDING_ADDRESS = "0xcf9C965EE0224768aF3dBE24A604e7c4Fe707850";
 
 // A .env.local file overrides these for a local Hardhat node (see .env.local.example).
 const env = import.meta.env;
